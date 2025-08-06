@@ -1,0 +1,103 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Ninja Recipes</title>
+  <link href="./output.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100 font-sans">
+    <div class="flex min-h-screen">
+       <!-- Sidebar -->
+     <aside class="w-64 bg-white shadow-md p-6">
+      <h1 class="text-xl font-bold text-gray-800 mb-6">FOOD NINJA</h1>
+      <nav class="space-y-4">
+        <a href="#" class="flex items-center text-blue-600 font-semibold">
+          <span class="mr-2">🏠</span> Home
+        </a>
+        <a href="#" class="flex items-center text-gray-700 hover:text-blue-600">
+          <span class="mr-2">📖</span> About
+        </a>
+        <a href="#" class="flex items-center text-gray-700 hover:text-blue-600">
+          <span class="mr-2">📁</span> Content
+        </a>
+      </nav>
+     </aside>
+
+     <main class="flex-1 p-10 bg-gray-50">
+      <div class="flex justify-end space-x-4 mb-6">
+        <button class="border border-red-500 text-red-500 px-4 py-1 rounded-full hover:bg-red-50">LOGIN</button>
+        <button class="border border-red-500 text-red-500 px-4 py-1 rounded-full hover:bg-red-50">SIGN UP</button>
+      </div>
+
+      <h2 class="text-4xl font-bold text-gray-800">Recipes</h2>
+      <p class="text-xl text-gray-500 mb-8">For African Cuisine</p>
+
+      <h3 class="text-lg font-semibold text-gray-700 mb-2">Latest Recipes</h3>
+      <p class="text-gray-600 mb-8">
+        African cuisine is incredibly diverse, with a wide array of dishes and flavors.
+        Some popular dishes include Jollof rice, Egusi soup, Bobotie, and Tagine,
+        representing various regions and culinary traditions.
+      </p>
+
+      <!-- Recipes Grid -->
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- Card 1 -->
+        <div class="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition">
+          <div class="relative">
+            <img src="img/WhatsApp Image 2025-07-28 at 13.50.20_c9016709.jpg" alt="Fufu" class="w-full h-48 object-cover">
+            <span class="absolute top-2 left-2 bg-orange-500 text-white text-xs px-2 py-1 rounded-full">25 MINS</span>
+          </div>
+          <div class="p-4">
+            <h4 class="font-bold text-lg">Fufu and Egusi Soup</h4>
+            <p class="text-sm text-gray-500">Recipes By Deborah</p>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition">
+          <div class="relative">
+            <img src="img/WhatsApp Image 2025-07-28 at 13.50.20_039aeb9f.jpg" alt="Jollof Rice" class="w-full h-48 object-cover">
+            <span class="absolute top-2 left-2 bg-orange-500 text-white text-xs px-2 py-1 rounded-full">25 MINS</span>
+          </div>
+          <div class="p-4">
+            <h4 class="font-bold text-lg">Jollof Rice</h4>
+            <p class="text-sm text-gray-500">Recipes By Kelvin</p>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition">
+          <div class="relative">
+            <img src="img/WhatsApp Image 2025-07-28 at 13.50.20_c9e3ea89.jpg" alt="Tilapia" class="w-full h-48 object-cover">
+            <span class="absolute top-2 left-2 bg-orange-500 text-white text-xs px-2 py-1 rounded-full">25 MINS</span>
+          </div>
+          <div class="p-4">
+            <h4 class="font-bold text-lg">Tilapia & fried plantains</h4>
+            <p class="text-sm text-gray-500">Recipes By Bryan</p>
+          </div>
+        </div>
+      </div>
+     </main>
+    </div>
+
+    <!-- Footer -->
+<footer class="bg-white border-t mt-10">
+  <div class="max-w-6xl mx-auto px-6 py-8 flex flex-col md:flex-row justify-between items-center text-gray-600 text-sm">
+    
+    <!-- Left -->
+    <div class="mb-4 md:mb-0">
+      <p>&copy; 2025 TechSavvy. All rights reserved.</p>
+    </div>
+
+    <!-- Right -->
+    <div class="flex space-x-4">
+      <a href="#" class="hover:text-blue-600 transition">Privacy Policy</a>
+      <a href="#" class="hover:text-blue-600 transition">Terms of Service</a>
+      <a href="#" class="hover:text-blue-600 transition">Contact</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
